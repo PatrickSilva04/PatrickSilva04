@@ -2,7 +2,7 @@
 
 **`Desenvolvedor Front-End`**
 
-Me chamo Patrick Silva, tenho 21 anos e sou natural de Curtiba, Paraná. Atualmente, estou cursando Técnico em Desenvolvimento de Sistemas pelo SENAI.
+Me chamo Patrick Silva, tenho 21 anos e sou natural de Curtiba, Paraná. Atualmente, conclui o curso  Técnico em Desenvolvimento de Sistemas pelo SENAI.
 
 Sou apaixonado por tecnologia, programação e inovações, e estou sempre em busca de novos conhecimentos e desafios na área de desenvolvimento de software. Aqui no GitHub, compartilho meus projetos, estudos e aprendizados, com foco especial em desenvolvimento web, lógica de programação e soluções criativas para o dia a dia.
 
