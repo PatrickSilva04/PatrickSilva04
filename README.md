@@ -14,7 +14,7 @@ Aqui compartilho projetos, estudos e aprendizados com foco em desenvolvimento we
 
 - **[Crud-TCC](https://github.com/PatrickSilva04/Crud-TCC)** — aplicação CRUD desenvolvida como projeto de conclusão, com React e Vite.
 - **[loja-de-tenis-dev](https://github.com/PatrickSilva04/loja-de-tenis-dev)** — loja virtual de tênis com áreas de login, loja e carrinho.
-- **[viacepAutomaticoComCep](https://github.com/PatrickSilva04/viacepAutomaticoComCep)** — preenchimento automático de endereço a partir do CEP, com React, TypeScript e Tailwind.
+- **[Buscador de CEP](https://github.com/PatrickSilva04/viacepAutomaticoComCep)** — preenchimento automático de endereço a partir do CEP, com React, TypeScript e Tailwind.
 - **[landing-page-portfolio](https://github.com/PatrickSilva04/landing-page-portfolio)** — template responsivo de landing page para portfólio, com HTML, CSS, JavaScript e animações ao rolar a página. [Ver demonstração](https://silly-pastelito-c73724.netlify.app)
 
 ### 🛠️ Tecnologias que uso
