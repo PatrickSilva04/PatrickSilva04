@@ -6,7 +6,7 @@ Sou Patrick Silva, de Curitiba, Paraná. Concluí o curso Técnico em Desenvolvi
 
 Aqui compartilho projetos, estudos e aprendizados com foco em desenvolvimento web — principalmente interfaces com React, TypeScript e JavaScript, e soluções práticas para o dia a dia.
 
-📎 [LinkedIn](https://www.linkedin.com/in/patrick-ferreira-a04a55155/)
+📎 [LinkedIn](https://www.linkedin.com/in/patrickferreirasilva/)
 
 ---
 
